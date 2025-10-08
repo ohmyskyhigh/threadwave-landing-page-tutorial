@@ -180,7 +180,7 @@ src/
 Runkun Miao ([@_rain_miao_](https://x.com/_rain_miao_))
 雨人儿([@雨人儿](https://xhslink.com/m/4LqaerY3N24))
 微信：雨人儿
-![微信二维码](public/wechat.PNG)
+<img src="public/wechat.PNG" alt="微信二维码" width="33%" />
 
 ## 教程
-![教程链接](public/tutorial.PNG)
+<img src="public/tutorial.PNG" alt="教程链接" width="33%" />
